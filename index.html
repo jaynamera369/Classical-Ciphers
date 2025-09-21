@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classical Cipher Playground</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🔐 Classical Cipher Playground</h1>
+
+    <!-- Input Text -->
+    <label for="inputText">Enter your text:</label>
+    <textarea id="inputText" placeholder="Type your message here"></textarea>
+
+    <!-- Cipher Selection -->
+    <label for="cipherType">Choose Cipher:</label>
+    <select id="cipherType">
+      <option value="caesar">Caesar Cipher</option>
+      <option value="monoalphabetic">Monoalphabetic Cipher</option>
+      <option value="transposition">Transposition Cipher</option>
+    </select>
+
+    <!-- Shift or Key Input (for Caesar & Transposition) -->
+    <label for="keyInput">Shift/Key:</label>
+    <input type="text" id="keyInput" placeholder="Enter shift (Caesar) or key (Transposition)">
+
+    <!-- Buttons -->
+    <div class="buttons">
+      <button onclick="encryptText()">Encrypt</button>
+      <button onclick="decryptText()">Decrypt</button>
+      <button onclick="clearFields()">Clear</button>
+    </div>
+
+    <!-- Output -->
+    <label for="outputText">Output:</label>
+    <textarea id="outputText" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
